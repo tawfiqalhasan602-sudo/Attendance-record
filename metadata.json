@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Record Command Center",
+  "description": "Real-time employee timekeeping, admin workforce analytics, mobile punch companion, and PDF/Excel attendance reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
